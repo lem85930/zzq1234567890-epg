@@ -30,12 +30,10 @@ Access eClutch (免费)
 Action Hollywood Movies
 Action Hollywood Movies (免费)
 Action爽片台
-Animax
 Animax HD
 Animax香港
 Aniplus
 Arirang TV
-Arirang TV HD
 Asian Food Network 亚洲美食频道
 AsianFoodNetwork亚洲美食频道
 Asianet
@@ -64,7 +62,6 @@ BBC LIFESTYLE
 BBC Lifestyle
 BBC Lifestyle HD
 BBC Lifestyle香港
-BBC NEWS HD
 BBC News
 BBC News HD
 BBC News香港
@@ -77,14 +74,12 @@ BOO
 Berita RTM
 Bernama TV
 Blippi & Friends
-Bloomberg
 Bloomberg TV
 Bloomberg Television
 Bloomberg Television香港
 BloombergTV
 CARTOON NTWK
 CARTOONITO
-CARTOONITO HD
 CATCH PLAY电影台
 CATCHPLAY电影台
 CBeebies
@@ -129,7 +124,6 @@ CNN
 CNN HD
 CNN International
 CNN 国际新闻网络香港
-CNNI HD
 CNN国际新闻台
 CNN头条新闻台(HLN)
 CN卡通频道
@@ -139,19 +133,15 @@ COLORS Tamil HD
 CTI ASIA
 Cartoon Network
 Cartoon Network香港
-CatchPlay HD
 Cbeebies
-Cbeebies HD
 Channel 5
 Channel 8
 Channel News Asia
-Channel NewsAsia
 Channel Suria
 Channel U
 Channel Vasantham
 Cinema One Global
 CinemaWorld
-CinemaWorld HD
 CinemaWorld频道
 Citra Entertainment
 Classic电影台
@@ -161,15 +151,11 @@ Crema.TV (免费)
 Cricbuzz
 Crime + Investigation HD
 Crime犯罪台
-DAZN 2
-DAZN 3
 DAZN体育台
 DISCOVERY
 DISCOVERY ASIA
-DMAX HD
 DMAX有线
 DMAX香港
-DREAMWORKS
 DW
 DW (English)香港
 DW德国之声
@@ -177,7 +163,6 @@ Da Vinc香港
 DayStar
 Deal or No Deal
 Discovery
-Discovery Asia HD
 Discovery Asia有线
 Discovery Asia香港
 Discovery Channel香港
@@ -186,7 +171,6 @@ Discovery 科学频道香港
 DiscoveryAsia
 DiscoveryDMAX
 DiscoveryEVE
-Discovery科学HD
 Discovery科学台(Science)
 Discovery科学频道有线
 Docsville (免费)
@@ -202,14 +186,8 @@ EBS2
 ELEVEN SPORTS 1
 ELEVEN SPORTS 2
 ELTV生活英语台
-ETtoday综合台
 EUROSPORT
-EUROSPORT HD
-EVE HD
 EVE有线
-EYE TV戏剧台HD
-EYE TV旅游台HD
-Euronews
 Eurosport
 Euro欧风电影台
 FIFA World Cup CH01
@@ -217,21 +195,16 @@ FIFA+
 FRANCE 24
 FRANCE24
 FRANCE24 英文台
-FRANCE24E HD
-FRANCE24F
 Family欢乐台
 Fashion TV (免费)
-Fashion TV HD
 Fear Factor
 Focus 风采戏剧台
 Focus探索新知台
-Food Network 美食台HD
 Food Network香港
 France 24
 France 24 (French)
 France 24香港
 Freeman @台湾
-Fun探索娱乐台 4K
 GINX Esports TV
 GLOBLTREKKER探索世界
 GMA Life T
@@ -240,7 +213,6 @@ GOLF CHANNEL
 GRTN生活频道
 GinxTV电竞频道
 Global Trekker
-Global Trekker HD
 GlobalTrekker
 GlobalTrekker(免费)
 Globetrotter (免费)
@@ -267,7 +239,6 @@ HISTORY
 HISTORY HD新加坡版
 HISTORY香港
 HITS
-HITS HD
 HITS HD新加坡版
 HITS MOVIES
 HITS MOVIES HD新加坡版
@@ -329,7 +300,6 @@ KBSW
 KIX
 KJ日韩电影台
 KLT-靖天国际台
-KLT-靖天国际台HD
 KPLUS
 KTV
 KTV HD
@@ -338,14 +308,11 @@ Karisma
 Kartoon Channel!
 K频道
 LOVE NATURE
-LOVE NATURE 4K
 LOVE NATURE有线
 LOVENATURE
 LS TIME电影台
 LUXE TV Channel
-LUXE TV HD
 Lifetime
-Lifetime HD
 Lifetime HD新加坡版
 Lifetime 娱乐频道
 Lifetime香港
@@ -361,22 +328,18 @@ MBC every1
 MBC music
 MBC net
 MBC on
-MCE 我的欧洲电影台
 MOMO TV
 MOMO亲子台
 MOMO综合台
 MOVIE MOVIE
 MTV India
 MTV Live音乐频道
-MTV综合台HD
 MTV综合电视台
 MUCH TV
 MUTV
 MagellanTV频道 (麦哲伦频道)
 Mango TV
 MasterChef
-Medici-arts HD
-Mezzo Live
 Mezzo Live HD
 MezzoLive
 Moonbug Kids
@@ -394,7 +357,6 @@ NHK WORLD-JAPA香港
 NHK World Premium
 NHK World-Japan
 NHK新闻资讯台
-NHK新闻资讯台HD
 NICK JR
 NICKELODEON
 NOW 70s
@@ -408,7 +370,6 @@ NewTV古装剧场 (免费)
 NewsWorld (免费)
 Nice TV 靖天欢乐台
 Nick Jr
-Nick Jr.
 Nick Jr. HD新加坡版
 Nick Jr. 儿童频道
 Nick Jr.(小尼克)
@@ -449,9 +410,7 @@ OASIS
 ONE (Malay)
 ONE HD
 OUTtv
-OUTtv HD
 OneTV 综合频道
-PET CLUB TV HD
 PET CLUB TV宠物频道有线
 PETCLUBTV
 PHOENIX
@@ -470,7 +429,6 @@ RANIA
 RIA
 ROCK ACTION 摇滚电影
 ROCK Action
-ROCK Action HD
 ROCK Action 电影频道
 ROCK ENTERTAINMENT
 ROCK EXTREME
@@ -478,7 +436,6 @@ ROCK Entertainment
 ROCK Entertainment HD新加坡版
 ROCK Entertainment 摇滚娱乐频道
 ROCK Entertainment香港
-ROCK Extreme
 ROCK Global Trekker
 ROCK X EXTREME
 ROCK X Stream
@@ -525,7 +482,6 @@ SeaVa Asia (免费)
 SeaVa Kids (免费)
 Sky News HD新加坡版
 Sky News香港
-Smart 知识HD
 Smart知识台
 Sony Entertainment Televis新加坡版
 Sony MAX
@@ -548,10 +504,8 @@ TLC 旅游生活频道
 TLC旅游生活频道香港
 TRACE Sport Stars
 TRACE Sport Stars (免费)
-TRACE Sport Stars HD
 TRACE Urban
 TRACE Urban (免费)
-TRACE Urban HD
 TRACESportStars
 TUTOR TV
 TV ALHIJRAH
@@ -580,7 +534,6 @@ TVBS新闻
 TVBS新闻台
 TVBS欢乐台
 TVBS精采台
-TVBS精采台HD
 TVB功夫台
 TVB新闻新加坡版
 TVB无线新闻台(TVB News)
@@ -593,13 +546,11 @@ TVB翡翠剧集台(TVB Drama)
 TVB翡翠娱乐台(TVBe)
 TVB翡翠综合台(TVBJ1)
 TVS
-TaiwanPlus
 TaiwanPlus有线
 The Filipino Channel HD
 The Indonesia Channel (免费)
 Thrill
 TraceUrban
-Travel Channel HD
 TravelChannel
 Travelxp HD
 U Panda TV
@@ -613,7 +564,6 @@ W-Sport
 WTO姐妹会
 Wahaha喜剧台
 Warner TV
-Warner TV HD
 WarnerTV
 Wild Stuff (免费)
 Winner金奖台
@@ -709,12 +659,9 @@ meWATCH LIVE 1
 meWATCH LIVE 2
 meWATCH LIVE 5
 momo 1台
-momo1台HD
 momo2台
-momo2台HD
 momo亲子台
 momo综合台
-momo综合台HD
 moov
 myTV SUPER 18台
 myTV SUPER直播足球2台
@@ -739,7 +686,6 @@ that's Rock (免费)
 trace sport star运动明星
 tvN
 tvN Asia
-tvN HD
 tvN HD新加坡版
 tvN Movies
 tvN有线
@@ -747,7 +693,6 @@ tvN香港
 video express rentnow
 viu6
 wedotv Movies
-wedotv Movies HD
 一步一脚印 - 人生故事
 七大罪
 三十而已
@@ -756,14 +701,11 @@ wedotv Movies HD
 三沙卫视香港
 三立iNEWS
 三立台湾台
-三立戏剧台HD
 三立新闻LIVE
 三立新闻iNEWS
 三立新闻台
 三立综合台
-三立综合台HD
 三立财经新闻台
-三立财经新闻台HD
 三立都会台
 上海东方卫视
 上海五星体育
@@ -795,14 +737,9 @@ wedotv Movies HD
 东森财经新闻
 东森财经新闻台
 东森购物1台
-东森购物1台HD
 东森购物2台
-东森购物2台HD
 东森购物3台
-东森购物3台HD
-东森购物4台HD
 东森购物5台
-东森购物5台HD
 东森购物一台
 东森购物三台
 东森购物二台
@@ -830,16 +767,12 @@ wedotv Movies HD
 中央电视台新闻频道香港
 中央电视台综合频道 (港澳版) (免费)
 中视
-中视HD
 中视主频
 中视数位台
 中视新闻
-中视新闻HD
 中视新闻台
 中视经典台
-中视经典台HD
 中视菁采台
-中视菁采台HD
 乐活频道
 九九敬老频道
 九州缥缈录
@@ -853,27 +786,21 @@ wedotv Movies HD
 亚洲卫视
 亚洲新闻台
 亚洲新闻台香港
-亚洲旅游HD
 亚洲旅游台
 亚洲旅游台有线
-亚洲综合HD
 亚洲美食台香港
-亚洲美食频道
 亚艺华语台
 亲子探索台
 人气动漫预告
 人间卫视
-人间卫视HD
 仁心俱乐部
 以爱为营
 优漫卡通
-佛卫慈悲台
 佛卫电视慈悲台
 俏摩女抢头婚
 俗女养成记
 俗女养成记S1
 信吉电视台
-信吉艺文台HD
 信大电视台
 倚天屠龙记 2019
 倪珍播新闻
@@ -884,7 +811,6 @@ wedotv Movies HD
 全民星攻略
 全民星攻略 知识开箱
 全球财经网频道
-八大优频道
 八大娱乐台
 八大戏剧台
 八大第一台
@@ -894,10 +820,7 @@ wedotv Movies HD
 八尺门的辩护人
 公共电视台
 公用频道
-公视(HD)
-公视儿少台HD
 公视台语台
-公视台语台HD
 公视戏剧
 关于我转生变成史莱姆这档事
 兵团卫视
@@ -929,20 +852,14 @@ wedotv Movies HD
 半岛国际新闻台
 半岛电视台英语频道
 半岛电视台英语频道香港
-半岛英语新闻台Al Jazeera English HD
 华艺MBC综合台有线
 华艺中文台
 华艺台湾台
-华艺台湾台 HD
-华艺影剧台
 华藏卫星电视台
-华藏卫视HD
 华视
-华视HD
 华视主频
 华视教育体育文化台
 华视新闻
-华视新闻资讯HD
 华视新闻资讯台
 华语剧台
 华语金选台
@@ -951,27 +868,21 @@ wedotv Movies HD
 博斯无限二台
 博斯无限二台有线
 博斯无限台
-博斯无限台HD
 博斯无限台有线
-博斯网球HD
 博斯网球台
 博斯网球台有线
 博斯运动一台
 博斯运动二台
-博斯运动二台HD
 博斯运动二台有线
 博斯高球一台
 博斯高球一台有线
 博斯高球二台
 博斯高球二台有线
 博斯高球台
-博斯魅力HD
 博斯魅力台
 博斯魅力网
 博斯魅力网有线
 历史频道
-历史频道HD
-原住民族电视HD
 原住民族电视台
 厦门1
 厦门2
@@ -979,12 +890,10 @@ wedotv Movies HD
 去有风的地方
 双子卫视
 古典音乐台
-古典音乐台HD
 台湾1001个故事
 台湾向前行
 台湾启示录
 台湾壹百种味道
-台湾戏剧HD
 台湾戏剧台
 台湾最前线
 台湾灵异事件
@@ -993,14 +902,10 @@ wedotv Movies HD
 台湾第一等
 台湾综合台
 台湾艺术台
-台视HD
 台视主频
 台视新闻
-台视新闻HD
 台视新闻台
-台视综合
 台视综合台
-台视财经HD
 台视财经台
 史上最强弟子兼一(中文版)
 吉林卫视
@@ -1014,17 +919,14 @@ wedotv Movies HD
 哈哈台
 哥布林杀手
 唯一继承者
-唯心电视HD
 唯心电视台
 啦啦队独家专访
 喀秋莎
 四川卫视
 回到20岁
 国会频道1
-国会频道1HD
 国会频道1台
 国会频道2
-国会频道2HD
 国会频道2台
 国兴卫视
 国学频道
@@ -1036,21 +938,15 @@ wedotv Movies HD
 地球档案库
 地球黄金线 - 压马路去
 城市猎人
-壹电视新闻HD
 壹电视新闻台
-壹电视电影台HD
-壹电视综合 HD
 夏日阳光海浪声
 大新闻大爆卦
 大湾区卫视香港
 大爱二台
-大爱二台HD
 大爱电视
-大爱电视HD
 大爱电视台
 大生意人
 大立电视台
-大立电视台 HD
 大胃王来了！
 大自然流水声
 大轮回
@@ -1071,7 +967,6 @@ wedotv Movies HD
 天津卫视
 天美丽电视台
 天良综合台
-天良综合台 HD
 头脑共助
 奥林匹克官网直播
 女人我最大 - 就是要变瘦
@@ -1080,9 +975,7 @@ wedotv Movies HD
 好搭档
 好消息
 好消息2台
-好消息HD
 好消息二台
-好消息二台HD
 好消息卫星电视台
 好莱坞电影台
 好运来
@@ -1093,23 +986,16 @@ wedotv Movies HD
 安徽卫视
 安徽广播电视台国际频道 (免费)
 完美的家族
-客家电视HD
 客家电视台
 家业
 家宴
 富立电视台
-富立电视台HD
-寰宇HD综合
 寰宇全视界
-寰宇新闻HD
 寰宇新闻台
 寰宇新闻台湾台
-寰宇新闻台湾台HD
-寰宇财经HD
 寰宇财经台
 小公视
 尼克儿童频道
-尼克儿童频道HD
 居家乐活频道香港
 山东体育休闲频道
 山东农科频道
@@ -1147,11 +1033,8 @@ wedotv Movies HD
 彩虹频道
 彰化生活台
 影迷数位电影台
-影迷数位电影台HD
 影迷数位纪实台
-影迷数位纪实台HD
 徐海莉 Hailey
-德国之声
 德国之声电视台
 怪医黑杰克TV(中文版)
 怪奇研究室
@@ -1178,7 +1061,6 @@ wedotv Movies HD
 新哆啦A梦(中文版)2台
 新唐人亚太台
 新天地民俗台
-新天地民俗台 HD
 新忍者哈特利
 新疆卫视
 新视觉
@@ -1195,11 +1077,9 @@ wedotv Movies HD
 时尚运动X
 明珠台 (免费)
 智叻乐园
-智林体育HD
 智林体育台
 智林体育台有线
 暗杀教室
-曼迪日本台HD
 最强的身体
 有你的时光里
 木曜4超玩 一日系列
@@ -1221,24 +1101,19 @@ wedotv Movies HD
 欧飞动作电影台
 欧飞电影台
 正德电视台
-正德电视台HD
 步步惊心
 武媚娘传奇
 母仪天下
 毛茸茸亲子台
 民视
-民视HD
 民视台湾台
-民视台湾台HD
 民视异言堂
 民视影剧台
 民视新闻
 民视新闻台
-民视新闻台HD
 民视旅游台
 民视无线台
 民视第一台
-民视第一台HD
 民视综艺台
 水龙吟
 江苏体育休闲频道
@@ -1299,7 +1174,6 @@ wedotv Movies HD
 湾声线上音乐厅
 溢游未尽
 溢起趣打卡
-滚动力 rollor
 滚动力 rollor有线
 滚动力rollor
 演唱会直击
@@ -1311,7 +1185,6 @@ wedotv Movies HD
 澳门资讯 94台
 灿如繁星
 爆谷台
-爱尔达体育1台
 爱尔达体育2台
 爱尔达体育3台
 爱尔达体育4台
@@ -1321,11 +1194,9 @@ wedotv Movies HD
 爱尔达体育MAX4台
 爱尔达宠物运动台
 爱尔达影剧台
-爱尔达影剧台HD
 爱尔达日韩台
 爱尔达生活旅游台
 爱尔达综合台
-爱尔达综合台HD
 爱．回家SUPER煲 (免费)
 狗屎写手
 猎人(中文版)
@@ -1339,7 +1210,6 @@ wedotv Movies HD
 生命的赢家
 电影原声台CMusic
 番薯卫星电视台
-番薯电视台
 疗愈下雨声
 看板人物
 看看新闻直播
@@ -1369,7 +1239,6 @@ wedotv Movies HD
 纬来戏剧台
 纬来日本台
 纬来电影台
-纬来精采HD
 纬来综合台
 纬来育乐台
 纾压雷雨声
@@ -1379,14 +1248,9 @@ wedotv Movies HD
 综艺大集合
 罪案 + 侦缉香港
 罪案侦缉频道
-罪案侦缉频道HD
 美丽人生购物台
-美亚电影HD
 美亚电影台
-美好1台HD
-美好2台
 美食星球
-美食星球HD
 翡翠一台(TVB1)
 翡翠台
 翡翠台 (免费)
@@ -1398,7 +1262,6 @@ wedotv Movies HD
 葬送的芙莉莲
 蜡笔小新(中文版)
 西藏卫视
-视纳华仁纪实台HD
 视纳华仁纪实频道
 詹姆士出走料理
 让我看见你是谁
@@ -1409,12 +1272,10 @@ wedotv Movies HD
 超人力霸王台
 超视
 车迷TV
-车迷TV HD
 辽宁卫视
 达摩本草 x 立适康
 达文西频道
 达文西频道(免费)
-达文西频道HD
 运通财经综合台
 进击的台湾
 遗憾拼图
@@ -1422,7 +1283,6 @@ wedotv Movies HD
 酷洛米的缤纷旅程 (中文版)
 酸甜之味
 采昌影剧台
-采昌影剧台HD
 重庆卫视
 重温经典频道
 金光布袋戏
@@ -1447,31 +1307,21 @@ wedotv Movies HD
 青海卫视
 靖天中文台
 靖天卡通台
-靖天卡通台 HD
-靖天戏剧HD
 靖天戏剧台
-靖天日本HD
 靖天日本台
 靖天日本台靖天
 靖天映画
-靖天映画HD
 靖天映画有线
-靖天电影HD
 靖天电影台
 靖天电影有线
 靖天综合台
-靖天综合台HD
 靖天综合台靖天
-靖天育乐HD
 靖天育乐台
 靖天购物一台有线
-靖天资讯HD
 靖天资讯台
 靖天资讯台靖天
 靖洋卡通Nice Bingo
-靖洋卡通台Nice Bingo HD
 靖洋卡通有线
-靖洋戏剧HD
 靖洋戏剧台
 非凡商业台
 非凡大探索
@@ -1480,7 +1330,6 @@ wedotv Movies HD
 靠废柴技能【状态异常】成为最强的我将蹂躏一切
 韩国娱乐KMTV
 韩国娱乐台 KMTV
-韩国娱乐台KMTV HD
 韶华若锦
 风起西州
 食尚玩家 - 热血48小时
@@ -1501,30 +1350,22 @@ wedotv Movies HD
 麦卡贝综艺
 麦哲伦
 麦哲伦频道
-麦哲伦频道 HD
 黄金华剧台
 黄金岁月
 黄金翡翠台 (免费)
 黑龙江卫视
 齐鲁频道
 龙华偶像
-龙华偶像HD
 龙华偶像台
 龙华偶像台OTT
-龙华动画HD
 龙华卡通台
 龙华影剧
-龙华影剧HD
 龙华戏剧
-龙华戏剧HD
 龙华戏剧台
 龙华日韩台
-龙华洋片HD
 龙华洋片台
 龙华洋片台OTT
 龙华电影
-龙华电影HD
 龙华电影台
-龙华经典HD
 龙华经典台
 Ａ咖的路
