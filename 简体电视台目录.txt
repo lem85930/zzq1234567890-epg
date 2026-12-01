@@ -1,4 +1,4 @@
-11点热吵店 - 家庭亲子
+11点热吵店 - 两性关系
 16个夏天
 1905App 热血·影院
 1905App 环球经典
@@ -50,6 +50,7 @@ Astro Premier League 2
 Astro Premier League 3
 Astro Premier League 4
 Astro Premier League 5
+Astro Premier League 6
 Astro Sensasi HD
 Astro Showtime
 Astro Sports Plus
@@ -159,6 +160,7 @@ Cmusic
 Concerto (免费)
 Crema.TV (免费)
 Cricbuzz
+Cricbuzz 2
 Crime + Investigation HD
 Crime犯罪台
 DAZN 2
@@ -214,6 +216,7 @@ Eurosport
 Euro欧风电影台
 FIFA World Cup CH01
 FIFA+
+FIGHT SPORTS HD
 FRANCE 24
 FRANCE24
 FRANCE24 英文台
@@ -227,6 +230,7 @@ Focus 风采戏剧台
 Focus探索新知台
 Food Network 美食台HD
 Food Network香港
+Fox News Channel HD
 France 24
 France 24 (French)
 France 24香港
@@ -308,6 +312,10 @@ Hub Ruyi
 Hub Sports 1 HD
 Hub Sports 2 HD
 Hub Sports 3 HD
+Hub Sports 4 HD
+Hub Sports 5 HD
+Hub Sports 6 HD
+Hub Sports 7 HD
 Hub VV Drama HD
 INULTRA
 INULTRA(免费)
@@ -639,7 +647,12 @@ beIN SPORTS 3
 beIN SPORTS 4
 beIN SPORTS 5
 beIN SPORTS 6
+beIN SPORTS HD
 beIN SPORTS RUGBY
+beIN SPORTS2 HD
+beIN SPORTS3 HD
+beIN SPORTS4 HD
+beIN SPORTS5 HD
 cctv1
 cctv10
 cctv11
@@ -748,7 +761,7 @@ video express rentnow
 viu6
 wedotv Movies
 wedotv Movies HD
-一步一脚印 - 人生故事
+一步一脚印 - 综合访谈
 七大罪
 三十而已
 三国
@@ -877,7 +890,7 @@ wedotv Movies HD
 信大电视台
 倚天屠龙记 2019
 倪珍播新闻
-健康2.0 - 居家与生活
+健康2.0 - 综合医疗知识
 全大电视台
 全明星出发吧
 全明星观察中
@@ -915,7 +928,6 @@ wedotv Movies HD
 刀剑神域
 刀剑神域(中文版)
 刘德华台
-创世电视 (免费)
 加油喜事
 动物星球频道
 动物星球频道香港
@@ -1074,7 +1086,7 @@ wedotv Movies HD
 天良综合台 HD
 头脑共助
 奥林匹克官网直播
-女人我最大 - 就是要变瘦
+女人我最大 - 生活话题
 女医明妃传
 女神蒙上眼
 好搭档
@@ -1222,7 +1234,6 @@ wedotv Movies HD
 欧飞电影台
 正德电视台
 正德电视台HD
-步步惊心
 武媚娘传奇
 母仪天下
 毛茸茸亲子台
@@ -1334,7 +1345,6 @@ wedotv Movies HD
 玩家频道
 环宇财经
 班淑传奇
-瑞典超级足球联赛 - 哥登堡 对 天狼星 (没有评述) (晚上9:55)
 甘肃卫视
 甘霖体育台
 生命的赢家
@@ -1483,8 +1493,7 @@ wedotv Movies HD
 韩国娱乐台 KMTV
 韩国娱乐台KMTV HD
 韶华若锦
-风起西州
-食尚玩家 - 热血48小时
+食尚玩家-天菜就酱吃
 饕客揪爱吃
 香格里拉・开拓异境~粪作猎手挑战神作~
 香港天王台
