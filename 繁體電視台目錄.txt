@@ -49,8 +49,6 @@ Astro Premier League
 Astro Premier League 2
 Astro Premier League 3
 Astro Premier League 4
-Astro Premier League 5
-Astro Premier League 6
 Astro Sensasi HD
 Astro Showtime
 Astro Sports Plus
@@ -851,7 +849,6 @@ wedotv Movies HD
 信吉電視台
 信大電視台
 倚天屠龍記 2019
-倪珍播新聞
 健康2.0 - 綜合醫療知識
 優漫卡通
 內蒙古衛視
@@ -1241,6 +1238,7 @@ wedotv Movies HD
 江蘇電視台國際頻道 (免費)
 江蘇體育休閒頻道
 江西衛視
+沙特職業足球聯賽 - 艾塔亞文 對 艾伯哈 (沒有評述) (晚上10:40)
 河北三農
 河北少兒科教
 河北文旅體育
@@ -1433,6 +1431,7 @@ wedotv Movies HD
 鏡電視新聞台
 間諜家家酒
 關於我轉生變成史萊姆這檔事
+阿聯酋職業足球聯賽 - 艾查捷拉 對 艾阿恩 (英文評述) (晚上11:20)
 陝西新聞資訊
 陝西秦腔頻道
 陝西移動電視
@@ -1532,7 +1531,6 @@ wedotv Movies HD
 龍華日韓台
 龍華洋片HD
 龍華洋片台
-龍華洋片台OTT
 龍華經典HD
 龍華經典台
 龍華電影

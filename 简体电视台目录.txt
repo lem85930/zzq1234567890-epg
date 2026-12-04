@@ -49,8 +49,6 @@ Astro Premier League
 Astro Premier League 2
 Astro Premier League 3
 Astro Premier League 4
-Astro Premier League 5
-Astro Premier League 6
 Astro Sensasi HD
 Astro Showtime
 Astro Sports Plus
@@ -890,7 +888,6 @@ wedotv Movies HD
 信吉艺文台HD
 信大电视台
 倚天屠龙记 2019
-倪珍播新闻
 健康2.0 - 综合医疗知识
 全大电视台
 全明星出发吧
@@ -1264,6 +1261,7 @@ wedotv Movies HD
 江苏电视台国际频道 (免费)
 江苏综艺
 江西卫视
+沙特职业足球联赛 - 艾塔亚文 对 艾伯哈 (没有评述) (晚上10:40)
 河北三农
 河北卫视
 河北少儿科教
@@ -1445,6 +1443,7 @@ wedotv Movies HD
 间谍家家酒
 队长小翼
 队长小翼(中文版)
+阿联酋职业足球联赛 - 艾查捷拉 对 艾阿恩 (英文评述) (晚上11:20)
 陆贞传奇
 陕西体育休闲
 陕西农林
@@ -1532,7 +1531,6 @@ wedotv Movies HD
 龙华日韩台
 龙华洋片HD
 龙华洋片台
-龙华洋片台OTT
 龙华电影
 龙华电影HD
 龙华电影台
