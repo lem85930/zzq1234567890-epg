@@ -41,14 +41,13 @@ AsianFoodNetwork亞洲美食頻道
 Asianet
 Asianet Movies
 Astro Badminton
+Astro Badminton 2
 Astro Daebak
 Astro FAM Time
 Astro Football
 Astro Grandstand
 Astro Premier League
 Astro Premier League 2
-Astro Premier League 3
-Astro Premier League 4
 Astro Sensasi HD
 Astro Showtime
 Astro Sports Plus
@@ -834,6 +833,7 @@ wedotv Movies HD
 亞洲綜合HD
 亞洲美食台香港
 亞洲美食頻道
+亞洲聯賽冠軍盃精英聯賽 - 艾卡迪沙 對 艾沙瑪 (英文評述) (晚上11:55)
 亞洲衛視
 亞藝華語台
 人氣動漫預告
