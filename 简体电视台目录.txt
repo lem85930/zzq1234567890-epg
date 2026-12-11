@@ -48,6 +48,7 @@ Astro Football
 Astro Grandstand
 Astro Premier League
 Astro Premier League 2
+Astro Premier League 3
 Astro Sensasi HD
 Astro Showtime
 Astro Sports Plus
@@ -1040,7 +1041,6 @@ wedotv Movies HD
 国学频道
 国色芳华
 国际大小事
-国际视通ch4
 圣女魔力无所不能
 在一起，就好
 在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运～
@@ -1312,6 +1312,7 @@ wedotv Movies HD
 江苏靖江新闻
 江苏高邮TV-1
 江西卫视
+沙特职业足球联赛 - 费萨里 对 卡赫利 (没有评述) (晚上10:40)
 河北三农
 河北卫视
 河北少儿科教

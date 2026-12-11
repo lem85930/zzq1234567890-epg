@@ -48,6 +48,7 @@ Astro Football
 Astro Grandstand
 Astro Premier League
 Astro Premier League 2
+Astro Premier League 3
 Astro Sensasi HD
 Astro Showtime
 Astro Sports Plus
@@ -971,7 +972,6 @@ wedotv Movies HD
 國興衛視
 國色芳華
 國際大小事
-國際視通ch4
 在一起，就好
 在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～
 地球檔案庫《12/11即將下架》
@@ -1289,6 +1289,7 @@ wedotv Movies HD
 江蘇鹽城1套
 江蘇鹽都綜合
 江西衛視
+沙特職業足球聯賽 - 費薩裡 對 卡赫利 (沒有評述) (晚上10:40)
 河北三農
 河北少兒科教
 河北文旅體育
