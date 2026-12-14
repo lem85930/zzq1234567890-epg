@@ -47,7 +47,6 @@ Astro Football
 Astro Grandstand
 Astro Premier League
 Astro Premier League 2
-Astro Premier League 3
 Astro Sensasi HD
 Astro Showtime
 Astro Sports Plus
@@ -824,7 +823,6 @@ wedotv Movies HD
 九州縹緲錄
 九條好漢在一班
 乾隆王朝
-互動賽馬台 (免費試睇)
 亞洲劇台
 亞洲新聞台
 亞洲新聞台香港
@@ -1284,7 +1282,6 @@ wedotv Movies HD
 江蘇鹽城1套
 江蘇鹽都綜合
 江西衛視
-沙特職業足球聯賽 - 艾科魯特 對 希拉爾 (沒有評述) (晚上10:45)
 河北三農
 河北少兒科教
 河北文旅體育
@@ -1477,6 +1474,7 @@ wedotv Movies HD
 鏡電視新聞台
 間諜家家酒
 關於我轉生變成史萊姆這檔事
+阿聯酋職業足球聯賽 - 卡爾巴FC 對 阿爾華達 (英文評述) (晚上8:40)
 陝西新聞資訊
 陝西秦腔頻道
 陝西移動電視
