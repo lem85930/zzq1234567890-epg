@@ -3,6 +3,7 @@
 1905App 熱血·影院
 1905App 環球經典
 2026九合一選舉
+2027台南好Young跨年系列活動
 86 -不存在的戰區-
 ABC AUSTRALIA
 ABC Australia 澳洲公廣頻道
@@ -222,7 +223,6 @@ Family歡樂台
 Fashion TV (免費)
 Fashion TV HD
 Fear Factor
-Focus 流光影劇台
 Focus 風采戲劇台
 Focus探索新知台
 Food Network 美食台HD
@@ -1241,6 +1241,7 @@ wedotv Movies HD
 江蘇衛視4K超高畫質
 江蘇電視台國際頻道 (免費)
 江西衛視
+沙特職業足球聯賽 - 艾費哈 對 艾納斯 (英文評述) (晚上11:55)
 河北三農
 河北少兒科教
 河北文旅體育
@@ -1272,7 +1273,7 @@ wedotv Movies HD
 浙江衛視香港
 浙江錢江都市
 浙江電視台國際頻道 (免費)
-浦東電視台
+浦東電視台直播
 海南衛視
 海峽衛視
 海豚綜合台
