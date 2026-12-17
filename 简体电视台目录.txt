@@ -48,6 +48,8 @@ Astro Football
 Astro Grandstand
 Astro Premier League
 Astro Premier League 2
+Astro Premier League 3
+Astro Premier League 4
 Astro Sensasi HD
 Astro Showtime
 Astro Sports Plus
@@ -106,7 +108,6 @@ CGTN Documentary
 CHC 家庭影院
 CI
 CI 罪案侦查频道
-CI 罪案侦缉频道
 CINEMAX有线
 CINEMAX香港
 CITRA
@@ -153,7 +154,6 @@ CinemaWorld HD
 CinemaWorld频道
 Citra Entertainment
 Classic电影台
-Cmusic
 Concerto (免费)
 Crema.TV (免费)
 Cricbuzz
@@ -162,7 +162,6 @@ Crime + Investigation HD
 Crime犯罪台
 DAZN 2
 DAZN 3
-DAZN体育台
 DISCOVERY
 DISCOVERY ASIA
 DMAX HD
@@ -214,7 +213,6 @@ Euro欧风电影台
 FIFA World Cup CH01
 FIFA+
 FIGHT SPORTS HD
-FRANCE 24
 FRANCE24
 FRANCE24 英文台
 FRANCE24E HD
@@ -342,7 +340,6 @@ Kalaignar TV
 Karisma
 Kartoon Channel!
 K频道
-LOVE NATURE
 LOVE NATURE 4K
 LOVE NATURE有线
 LOVENATURE
@@ -390,7 +387,6 @@ Motorvision (免费)
 My Cinema Europe (免费)
 My Cinema Europe HD 我的欧洲电影
 My Cinema Europe HD 我的欧洲电影有线
-MyVideo体育台
 NANA
 NBA
 NHK WORLD PREMIUM
@@ -485,7 +481,6 @@ ROCK Entertainment 摇滚娱乐频道
 ROCK Entertainment香港
 ROCK Extreme
 ROCK Global Trekker
-ROCK X EXTREME
 ROCK X Stream
 ROCK Xstream摇滚极限频道
 ROCKAction
@@ -803,7 +798,6 @@ wedotv Movies HD
 东森综合台
 东森财经
 东森财经台
-东森财经新闻
 东森财经新闻台
 东森购物1台
 东森购物1台HD
@@ -987,7 +981,6 @@ wedotv Movies HD
 博斯魅力台
 博斯魅力网
 博斯魅力网有线
-历史频道
 历史频道HD
 原住民族电视HD
 原住民族电视台
@@ -1002,7 +995,6 @@ wedotv Movies HD
 台湾向前行
 台湾启示录
 台湾壹百种味道
-台湾大哥大女子公开赛
 台湾戏剧HD
 台湾戏剧台
 台湾最前线
@@ -1169,7 +1161,6 @@ wedotv Movies HD
 影迷数位纪实台HD
 徐海莉 Hailey
 德国之声
-德国之声电视台
 怪医黑杰克TV(中文版)
 怪奇研究室
 恋人的谎言
@@ -1264,7 +1255,8 @@ wedotv Movies HD
 江苏电视台国际频道 (免费)
 江苏综艺
 江西卫视
-沙特职业足球联赛 - 艾费哈 对 艾纳斯 (英文评述) (晚上11:55)
+沙特职业足球联赛 - 希拉尔 对 艾伯哈 (英文评述) (晚上11:55)
+沙特职业足球联赛 - 艾利雅德 对 伊蒂哈德 (英文评述) (晚上10:40)
 河北三农
 河北卫视
 河北少儿科教
@@ -1350,7 +1342,6 @@ wedotv Movies HD
 环宇财经
 班淑传奇
 甘肃卫视
-甘霖体育台
 生命的赢家
 电影原声台CMusic
 番薯卫星电视台
