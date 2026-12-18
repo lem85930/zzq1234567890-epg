@@ -1,9 +1,12 @@
+1 + 1 News
+1 + 1 Travel
 11点热吵店 - 两性关系
 16个夏天
 1905App 热血·影院
 1905App 环球经典
 2026九合一选举
 2027台南好Young跨年系列活动
+5-Minute Crafts
 86 -不存在的战区-
 ABC AUSTRALIA
 ABC Australia 澳洲公广频道
@@ -24,6 +27,7 @@ ARIRANG阿里郎频道
 ASMR行车纪录
 AURA
 AWANI
+AWE Plus
 AXN
 AXN HD
 AXN香港
@@ -31,6 +35,7 @@ Access eClutch (免费)
 Action Hollywood Movies
 Action Hollywood Movies (免费)
 Action爽片台
+Adventure Earth
 Animax
 Animax HD
 Animax香港
@@ -56,6 +61,8 @@ Astro Sports Plus
 Astro Tennis
 Astro Warna HD
 Astro30
+Autentic History
+Autentic Travel
 BBC EARTH
 BBC Earth
 BBC Earth HD
@@ -74,8 +81,11 @@ BBCLifestyle
 BBCNEWS
 BLOOMBERG  TV
 BOO
+BRAT TV
 Berita RTM
 Bernama TV
+Beyond Paranormal
+Black Enterprise Streaming Network
 Blippi & Friends
 Bloomberg
 Bloomberg TV
@@ -155,6 +165,7 @@ CinemaWorld频道
 Citra Entertainment
 Classic电影台
 Concerto (免费)
+Cozy Caf? by Stingray
 Crema.TV (免费)
 Cricbuzz
 Cricbuzz 2
@@ -173,7 +184,9 @@ DW (English)香港
 DW德国之声
 Da Vinc香港
 DayStar
+DayStar ES
 Deal or No Deal
+Discovering China
 Discovery
 Discovery Asia HD
 Discovery Asia有线
@@ -207,6 +220,7 @@ EVE HD
 EVE有线
 EYE TV戏剧台HD
 EYE TV旅游台HD
+EntrepreneurTV
 Euronews
 Eurosport
 Euro欧风电影台
@@ -229,6 +243,7 @@ Fox News Channel HD
 France 24
 France 24 (French)
 France 24香港
+FreeTV Saber Más
 Freeman @台湾
 Fun探索娱乐台 4K
 GINX Esports TV
@@ -243,6 +258,7 @@ Global Trekker HD
 GlobalTrekker
 GlobalTrekker(免费)
 Globetrotter (免费)
+Glory Kickboxing
 Golden影迷台
 Good TV
 HAPPY频道
@@ -288,6 +304,7 @@ Hami体育3台(免费)
 Hami大联盟1台
 Hami大联盟2台
 Hami热播台
+Hami热播台(免费)
 Hami足球1台
 History
 History 历史频道
@@ -314,6 +331,10 @@ Hub Sports 7 HD
 Hub VV Drama HD
 INULTRA
 INULTRA(免费)
+IRONBOAR US
+InTrouble
+Intravel
+Inwild
 JET TV
 JOJO 的奇妙冒险
 JStar极限台电影频道
@@ -346,6 +367,9 @@ LOVENATURE
 LS TIME电影台
 LUXE TV Channel
 LUXE TV HD
+LatiNation
+LatinoCircuit TV
+Legacy
 Lifetime
 Lifetime HD
 Lifetime HD新加坡版
@@ -384,6 +408,7 @@ MezzoLive
 Moonbug Kids
 Moonbug香港
 Motorvision (免费)
+Movie Music by Stingray
 My Cinema Europe (免费)
 My Cinema Europe HD 我的欧洲电影
 My Cinema Europe HD 我的欧洲电影有线
@@ -401,6 +426,7 @@ NICKELODEON
 NOW 70s
 NOW 80s
 NOW ROCK
+NTD
 Netflix香港
 New TV科教 (免费)
 NewTV养生 (免费)
@@ -419,6 +445,7 @@ Nickelodeon
 Nickelodeon Asia HD新加坡版
 Nickelodeon Asia尼克儿童频道
 Nickelodeon香港
+Nolly Africa
 Now Sports 1
 Now Sports 2
 Now Sports 3
@@ -446,6 +473,7 @@ Now Sports 英超TV1
 Now 高尔夫2
 Now 高尔夫3
 Now爆谷星影台
+OAN Plus
 OASIS
 ONE (Malay)
 ONE HD
@@ -463,10 +491,12 @@ Pandora潘朵啦高画质玩美台
 Pandora潘朵啦高画质粉红台
 Pet Club TV
 Pet Club TV (免费)
+Piel Salvaje
 Pokemon
 PopC
 Premier Sports
 QJ
+Qello Concerts by Stingray
 RANIA
 RIA
 ROCK ACTION 摇滚电影
@@ -487,7 +517,9 @@ ROCKAction
 ROCKEntertainment
 ROCKXStream
 ROCK综艺娱乐
+RTVI US FAST
 RT香港
+Real Crime Uncovered by VideoElephant
 Rialto Classic Movies (RCM) (免费)
 River Monsters
 Rock Action
@@ -525,6 +557,7 @@ SeaVa Asia (免费)
 SeaVa Kids (免费)
 Sky News HD新加坡版
 Sky News香港
+SkytopTV
 Smart 知识HD
 Smart知识台
 Sony Entertainment Televis新加坡版
@@ -535,6 +568,11 @@ Sony Vizha
 Stadium Astro
 Star Bharat
 Star Gold
+Stargaze by Stingray
+Stingray Classica
+Stingray DJAZZ
+Stingray Naturescape
+Stingray Qello Concerts
 Sukan+
 Sun Life
 Sun Music
@@ -546,9 +584,13 @@ THANGATHIRAI
 TLC
 TLC 旅游生活频道
 TLC旅游生活频道香港
+TRACE BRASIL
+TRACE LATINA
+TRACE SPORT STARS
 TRACE Sport Stars
 TRACE Sport Stars (免费)
 TRACE Sport Stars HD
+TRACE URBAN
 TRACE Urban
 TRACE Urban (免费)
 TRACE Urban HD
@@ -600,11 +642,13 @@ The Indonesia Channel (免费)
 Thrill
 TraceUrban
 Travel Channel HD
+Travel Escapes
 TravelChannel
 Travelxp HD
 U Panda TV
 VAANAVIL
 VINMEEN
+Valuetainment
 ViVa 1台
 Vijay TV HD
 Viu 频道
@@ -617,6 +661,7 @@ Warner TV HD
 WarnerTV
 Wild Stuff (免费)
 Winner金奖台
+World Poker Tour
 Yes娱乐
 ZEE TAMIL
 Zee Cinema
@@ -627,6 +672,7 @@ Zee TV
 Zee TV HD
 Zee Tamil HD
 Zee Thirai
+ZenLIFE by Stingray
 ZooMoo
 Z频道
 amc电影台
@@ -741,6 +787,7 @@ that's 70s (免费)
 that's 80s (免费)
 that's 90s00s (免费)
 that's Rock (免费)
+time2Rlx
 trace sport star运动明星
 tvN
 tvN Asia
@@ -751,6 +798,9 @@ tvN有线
 tvN香港
 video express rentnow
 viu6
+wedotv Amor
+wedotv Big Stories
+wedotv Cars
 wedotv Movies
 wedotv Movies HD
 一步一脚印 - 综合访谈
@@ -1255,8 +1305,7 @@ wedotv Movies HD
 江苏电视台国际频道 (免费)
 江苏综艺
 江西卫视
-沙特职业足球联赛 - 希拉尔 对 艾伯哈 (英文评述) (晚上11:55)
-沙特职业足球联赛 - 艾利雅德 对 伊蒂哈德 (英文评述) (晚上10:40)
+沙特职业足球联赛 - 艾塔亚文 对 费萨里 (英文评述) (晚上10:40)
 河北三农
 河北卫视
 河北少儿科教
