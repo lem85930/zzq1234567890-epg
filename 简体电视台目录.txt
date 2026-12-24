@@ -4,6 +4,7 @@
 16个夏天
 1905App 热血·影院
 1905App 环球经典
+2026 SBS歌谣大战 30th
 2026九合一选举
 2027台东跨年晚会
 2027台中最强跨年夜
@@ -56,6 +57,8 @@ Astro Football
 Astro Grandstand
 Astro Premier League
 Astro Premier League 2
+Astro Premier League 3
+Astro Premier League 4
 Astro Sensasi HD
 Astro Showtime
 Astro Sports Plus
@@ -652,6 +655,7 @@ Travel Escapes
 TravelChannel
 Travelxp HD
 U Panda TV
+UATV Espa?ol
 VAANAVIL
 VINMEEN
 Valuetainment
@@ -933,7 +937,6 @@ wedotv Movies HD
 佛卫电视慈悲台
 俏摩女抢头婚
 俗女养成记
-俗女养成记S1
 信吉电视台
 信吉艺文台HD
 信大电视台
@@ -1074,7 +1077,6 @@ wedotv Movies HD
 史上最强弟子兼一(中文版)
 吉林卫视
 后宫凌云传
-向风而行
 周星驰台
 咪咕体育
 咱的城 咱的市 咱台湾的味
@@ -1178,13 +1180,8 @@ wedotv Movies HD
 尼克儿童频道
 尼克儿童频道HD
 居家乐活频道香港
-山东体育休闲频道
-山东农科频道
 山东卫视
 山东少儿频道
-山东文旅频道
-山东生活频道
-山东综艺频道
 山西卫视
 广东4K超高清
 广东体育
@@ -1568,7 +1565,6 @@ wedotv Movies HD
 黄金岁月
 黄金翡翠台 (免费)
 黑龙江卫视
-齐鲁频道
 龙华偶像
 龙华偶像HD
 龙华偶像台
