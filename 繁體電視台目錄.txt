@@ -4,7 +4,7 @@
 16個夏天
 1905App 熱血·影院
 1905App 環球經典
-2026九合一選舉
+2026九合一選舉《1/6即將下架》
 2027台中最強跨年夜
 2027台南好Young跨年系列活動
 2027台東跨年晚會
@@ -56,6 +56,10 @@ Astro Football
 Astro Grandstand
 Astro Premier League
 Astro Premier League 2
+Astro Premier League 3
+Astro Premier League 4
+Astro Premier League 5
+Astro Premier League 6
 Astro Sensasi HD
 Astro Showtime
 Astro Sports Plus
@@ -190,6 +194,7 @@ Da Vinc香港
 DayStar
 DayStar ES
 Deal or No Deal
+Discovering China
 Discovery
 Discovery Asia HD
 Discovery Asia有線
@@ -416,7 +421,7 @@ My Cinema Europe (免費)
 My Cinema Europe HD 我的歐洲電影
 My Cinema Europe HD 我的歐洲電影有線
 MyVideo體育台
-NANA
+NANA《1/6即將下架》
 NBA
 NHK WORLD PREMIUM
 NHK WORLD-JAPAN
@@ -1208,7 +1213,7 @@ wedotv Movies HD
 木曜4超玩 一日系列
 末代廚娘
 朱元璋
-朱雀堂
+朱雀堂《1/6即將下架》
 東南衛視
 東方衛視
 東方衛視國際版版
@@ -1352,7 +1357,7 @@ wedotv Movies HD
 無線衛星亞洲台
 無線衛星新聞台
 無職轉生～到了異世界就拿出真本事～
-燦如繁星
+燦如繁星《1/6即將下架》
 爆谷台
 狗屎寫手
 獵人(中文版)
@@ -1362,7 +1367,7 @@ wedotv Movies HD
 環宇財經
 甘肅衛視
 甘霖體育台
-生命的贏家
+生命的贏家《1/6即將下架》
 番薯衛星電視台
 番薯電視台
 療癒下雨聲
@@ -1537,7 +1542,7 @@ wedotv Movies HD
 韓國娛樂台 KMTV
 韓國娛樂台KMTV HD
 韶華若錦
-頭腦共助
+頭腦共助《1/6即將下架》
 食尚玩家-天菜就醬吃
 饕客揪愛吃
 香格里拉・開拓異境~糞作獵手挑戰神作~
