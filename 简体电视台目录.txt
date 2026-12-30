@@ -420,7 +420,6 @@ Movie Music by Stingray
 My Cinema Europe (免费)
 My Cinema Europe HD 我的欧洲电影
 My Cinema Europe HD 我的欧洲电影有线
-MyVideo体育台
 NANA《1/6即将下架》
 NBA
 NHK WORLD PREMIUM
@@ -612,12 +611,15 @@ TV1
 TV2
 TV5MONDE
 TV5MONDE ASIE
+TV5MONDE STYLE
 TV5MONDE STYLE HD 生活时尚
 TV5MONDE Style
 TVB CLASSIC
 TVB E-NEWS
 TVB Plus (免费)
 TVB XING HE
+TVB 星河台
+TVB 生活台
 TVBJ
 TVBS
 TVBS 42 欢乐台
@@ -627,6 +629,7 @@ TVBS ASIA
 TVBS NEWS-互动直播
 TVBS 政经说
 TVBS 新闻台
+TVBS 财经
 TVBS亚洲新加坡版
 TVBS新闻
 TVBS新闻台
@@ -1143,7 +1146,6 @@ wedotv Movies HD
 天美丽电视台
 天良综合台
 天良综合台 HD
-头脑共助《1/6即将下架》
 奥林匹克官网直播
 女人我最大 - 生活话题
 女医明妃传
@@ -1431,6 +1433,7 @@ wedotv Movies HD
 粤语片台
 精选动漫台
 红豆2台
+纬来体育+
 纬来体育台
 纬来戏剧台
 纬来日本台

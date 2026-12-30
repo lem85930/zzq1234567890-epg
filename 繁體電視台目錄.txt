@@ -420,7 +420,6 @@ Movie Music by Stingray
 My Cinema Europe (免費)
 My Cinema Europe HD 我的歐洲電影
 My Cinema Europe HD 我的歐洲電影有線
-MyVideo體育台
 NANA《1/6即將下架》
 NBA
 NHK WORLD PREMIUM
@@ -612,12 +611,15 @@ TV1
 TV2
 TV5MONDE
 TV5MONDE ASIE
+TV5MONDE STYLE
 TV5MONDE STYLE HD 生活時尚
 TV5MONDE Style
 TVB CLASSIC
 TVB E-NEWS
 TVB Plus (免費)
 TVB XING HE
+TVB 星河台
+TVB 生活台
 TVBJ
 TVBS
 TVBS 42 歡樂台
@@ -627,6 +629,7 @@ TVBS ASIA
 TVBS NEWS-互動直播
 TVBS 政經說
 TVBS 新聞台
+TVBS 財經
 TVBS亞洲新加坡版
 TVBS新聞
 TVBS新聞台
@@ -1406,6 +1409,7 @@ wedotv Movies HD
 緯來綜合台
 緯來育樂台
 緯來電影台
+緯來體育+
 緯來體育台
 罪案 + 偵緝香港
 罪案偵緝頻道
@@ -1542,7 +1546,6 @@ wedotv Movies HD
 韓國娛樂台 KMTV
 韓國娛樂台KMTV HD
 韶華若錦
-頭腦共助《1/6即將下架》
 食尚玩家-天菜就醬吃
 饕客揪愛吃
 香格里拉・開拓異境~糞作獵手挑戰神作~
