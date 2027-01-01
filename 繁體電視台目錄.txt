@@ -1,14 +1,8 @@
-1 + 1 News
-1 + 1 Travel
 11點熱吵店 - 兩性關係
 16個夏天
 1905App 熱血·影院
 1905App 環球經典
 2026九合一選舉《1/6即將下架》
-2027台中最強跨年夜
-2027台南好Young跨年系列活動
-2027台東跨年晚會
-2027雄嗨趴高雄跨年晚會
 5-Minute Crafts
 86 -不存在的戰區-
 ABC AUSTRALIA
@@ -59,7 +53,6 @@ Astro Premier League 2
 Astro Premier League 3
 Astro Premier League 4
 Astro Premier League 5
-Astro Premier League 6
 Astro Sensasi HD
 Astro Showtime
 Astro Sports Plus
@@ -178,6 +171,7 @@ Cricbuzz
 Cricbuzz 2
 Crime + Investigation HD
 Crime犯罪台
+DAZN
 DAZN 2
 DAZN 3
 DAZN體育台
@@ -194,6 +188,7 @@ Da Vinc香港
 DayStar
 DayStar ES
 Deal or No Deal
+Discovering China
 Discovery
 Discovery Asia HD
 Discovery Asia有線
@@ -263,7 +258,6 @@ GinxTV電競頻道
 Global Trekker
 Global Trekker HD
 GlobalTrekker
-GlobalTrekker(免費)
 Globetrotter (免費)
 Glory Kickboxing
 Golden影迷台
@@ -332,7 +326,6 @@ Hub Sports 6 HD
 Hub Sports 7 HD
 Hub VV Drama HD
 INULTRA
-INULTRA(免費)
 IRONBOAR US
 InTrouble
 Intravel
@@ -379,7 +372,6 @@ Lifetime HD新加坡版
 Lifetime 娛樂頻道
 Lifetime香港
 LiveABC互動英語頻道
-LiveABC互動英語頻道(免費)
 Love Nature
 Love Nature 4K
 Love Nature HD
@@ -437,14 +429,12 @@ NewTV古裝劇場 (免費)
 NewTV養生 (免費)
 NewsWorld (免費)
 Nice TV 靖天歡樂台
-Nick Jr
 Nick Jr.
 Nick Jr. HD新加坡版
 Nick Jr. 兒童頻道
 Nick Jr.(小尼克)
 Nick Jr.香港
 NickJr.
-Nickelodeon
 Nickelodeon Asia HD新加坡版
 Nickelodeon Asia尼克兒童頻道
 Nickelodeon香港
@@ -483,9 +473,7 @@ ONE HD
 OUTtv
 OUTtv HD
 OneTV 綜合頻道
-PET CLUB TV HD
 PET CLUB TV寵物頻道有線
-PETCLUBTV
 PHOENIX
 PHOENIX NEWS
 PRIMA
@@ -495,7 +483,6 @@ Pandora潘朵啦高畫質粉紅台
 Pet Club TV
 Pet Club TV (免費)
 Piel Salvaje
-Pokemon
 PopC
 Premier Sports
 QJ
@@ -854,7 +841,6 @@ wedotv Movies
 中天娛樂台
 中天新聞台
 中天綜合台
-中央氣象署影音訊道
 中央電視台新聞頻道香港
 中央電視台綜合頻道 (港澳版) (免費)
 中華一番(中文版)
@@ -903,8 +889,6 @@ wedotv Movies
 優漫卡通
 內蒙古衛視
 全大電視台
-全明星出發吧
-全明星觀察中
 全民星攻略
 全民星攻略 知識開箱
 全球財經網頻道
@@ -1070,7 +1054,6 @@ wedotv Movies
 奧林匹克官網直播
 女人我最大 - 生活話題
 女神蒙上眼
-女醫明妃傳
 好搭檔
 好消息
 好消息2台
@@ -1173,7 +1156,6 @@ wedotv Movies
 成人節目資訊
 我們與惡的距離S1
 我們這一家
-我的明星村長
 我的真朋友
 我的老師叫小賀
 我要【招架】一切～反誤解的世界最強想成為冒險家～
@@ -1205,7 +1187,6 @@ wedotv Movies
 智林體育台有線
 暗殺教室
 曼迪日本台HD
-最強的身體
 木曜4超玩 一日系列
 末代廚娘
 朱元璋
@@ -1290,6 +1271,7 @@ wedotv Movies
 江蘇衛視4K超高畫質
 江蘇電視台國際頻道 (免費)
 江西衛視
+沙特職業足球聯賽 - 艾科魯特 對 艾哈森 (沒有評述) (晚上11:05)
 河北三農
 河北少兒科教
 河北文旅體育
@@ -1464,7 +1446,6 @@ wedotv Movies
 運通財經綜合台
 達摩本草 x 立適康
 達文西頻道
-達文西頻道(免費)
 達文西頻道HD
 遺憾拼圖
 遼寧衛視
